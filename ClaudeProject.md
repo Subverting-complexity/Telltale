@@ -243,7 +243,8 @@ rather than sprint.
 ## Bundled Skills
 
 Available as `/synergy:*`: acceptance-criteria, build, bulk-execute,
-code-architect, demo, pr-review, ecosystem-setup, execute, feature-discovery,
-functional-spec, grill, mockup, pr-body, preflight, spec, spec-driven,
-spec-hardening, support-request, tone, ui-ux, user-facing-communication,
-user-story, verify-feature, writing-github-issues.
+code-architect, demo, ecosystem-setup, execute, feature-discovery,
+functional-spec, grill, jev, mockup, orchestrate, pr-body, pr-review,
+preflight, release-notes, spec, spec-driven, spec-hardening, support-request,
+tone, ui-ux, user-facing-communication, user-story, verify-feature,
+writing-github-issues.
