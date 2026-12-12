@@ -1,6 +1,6 @@
 # Claude Code Ecosystem — Telltale
 
-Companion tools available on this machine. The `execute` and `code-review`
+Companion tools available on this machine. The `execute` and `pr-review`
 skills read this file so they use the tools instead of ignoring them. Each
 entry says what the tool is for and when it is worth reaching for on this
 repo. Nothing here is mandatory: if a tool is missing or fails, carry on
