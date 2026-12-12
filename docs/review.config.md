@@ -246,5 +246,4 @@ TypeScript + Vite frontend, over a local SQLite database.
 ```
 ---
 Reviewed at <SHA>
-🤖 Reviewed with Claude Code
 ```
