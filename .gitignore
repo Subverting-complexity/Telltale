@@ -16,7 +16,7 @@ publish/
 ## Local deploy
 deploy.bat
 
-# github-workflow plugin scratch files (per-session, never commit)
+# synergy plugin scratch files (per-session, never commit)
 .claude/plan.md
 .claude/projected-config.md
 .claude/preflight-passed.txt

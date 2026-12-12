@@ -2,7 +2,7 @@
 
 <!-- ClaudeProject schema: v1 -->
 
-Settings for the `github-workflow` plugin. All commands and the execute
+Settings for the `synergy` plugin. All commands and the execute
 skill read this file.
 
 ## Identity
@@ -242,7 +242,9 @@ rather than sprint.
 
 ## Bundled Skills
 
-Available as `/github-workflow:*`: acceptance-criteria, code-architect,
-code-review, debugging, doc-writer, ecosystem-setup, execute,
-feature-discovery, pr-description, preflight, repo-scaffolding,
-security-audit, structured-coding, user-story, verify-feature.
+Available as `/synergy:*`: acceptance-criteria, build, bulk-execute,
+code-architect, demo, ecosystem-setup, execute, feature-discovery,
+functional-spec, grill, jev, mockup, orchestrate, pr-body, pr-review,
+preflight, release-notes, spec, spec-driven, spec-hardening, support-request,
+tone, ui-ux, user-facing-communication, user-story, verify-feature,
+writing-github-issues.

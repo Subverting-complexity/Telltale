@@ -233,7 +233,7 @@ When a bug, security issue, architecture violation, or tech debt is found
 during development:
 
 - **Trivial and same scope**: fix in the current PR.
-- **Everything else**: run `/github-workflow:report-issue` to create a GitHub
+- **Everything else**: run `/synergy:report-issue` to create a GitHub
   issue. Never silently skip problems.
 - **Blocks current story**: fix it first on its own branch.
 
